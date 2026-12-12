@@ -1,0 +1,11 @@
+#!/usr/bin/env bash
+# Blocks a push if the tree contains secrets or real homelab identifiers.
+set -euo pipefail
+root=$(git rev-parse --show-toplevel)
+gitleaks git "$root" --redact --no-banner || { echo "BLOCKED: gitleaks found secrets"; exit 1; }
+deny="${HOMELAB_DENYLIST:-$HOME/.config/homelab/public-denylist.txt}"
+if [ -f "$deny" ]; then
+  hits=$(git -C "$root" grep -nIiE -f "$deny" HEAD -- . ':!scripts/pre-push' || true)
+  [ -z "$hits" ] || { echo "BLOCKED: real identifiers found (sanitize first):"; echo "$hits" | sed -E 's/:([^:]*):.*/:\1: <match hidden>/'; exit 1; }
+fi
+echo "pre-push: clean"
