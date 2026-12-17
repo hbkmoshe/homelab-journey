@@ -32,7 +32,7 @@ A read-only audit (network scans, hypervisor API with an auditor-only role, NAS 
 |---|---|---|
 | 0 | Discovery and baseline (read-only) | done |
 | 1 | Target architecture: zones, firewall matrix, placement, rollback plans | done |
-| 2 | Backups (Proxmox Backup Server, 3-2-1) and NAS migration with checksum verification | in progress (nightly backups + tested restore live) |
+| 2 | Backups (Proxmox Backup Server, 3-2-1) and NAS migration with checksum verification | in progress ([write-up](docs/phase-02-backups.md)) |
 | 3 | Zone-based firewall, default-deny between VLANs, Wi-Fi hardening | in progress ([write-up](docs/phase-03-network.md)) |
 | 4 | Central SSO (Authentik): OIDC, LDAP, forward-auth, MFA | planned |
 | 5 | Redundant internal DNS with failover | planned |
