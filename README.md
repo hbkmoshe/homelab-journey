@@ -40,7 +40,7 @@ A read-only audit (network scans, hypervisor API with an auditor-only role, NAS 
 | 7 | SIEM (Wazuh): agents, syslog, alerting | planned |
 | 8 | Remote access over Tailscale with per-user ACLs | planned |
 | 9 | Self-hosted services for family and friends | planned |
-| 10 | CCNA and cyber-range labs on isolated VLANs | first labs live ([write-up](docs/phase-10-labs.md)) |
+| 10 | Labs | CCNP ENCOR labs on EVE-NG + cyber range |
 | 11 | Dashboard and request/ticketing system | planned |
 
 ## How the work is run
