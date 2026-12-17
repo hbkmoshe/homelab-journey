@@ -35,7 +35,7 @@ A read-only audit (network scans, hypervisor API with an auditor-only role, NAS 
 | 2 | Backups (Proxmox Backup Server, 3-2-1) and NAS migration with checksum verification | in progress ([write-up](docs/phase-02-backups.md)) |
 | 3 | Zone-based firewall, default-deny between VLANs, Wi-Fi hardening | in progress ([write-up](docs/phase-03-network.md)) |
 | 4 | Central SSO (Authentik): OIDC, LDAP, forward-auth, MFA | planned |
-| 5 | Redundant internal DNS with failover | planned |
+| 5 | DNS ×2 | Done: primary + secondary with zone transfer |
 | 6 | Hardening: named admins, key-only SSH, Ansible, CIS/STIG-style scans | in progress (baseline scan done) |
 | 7 | SIEM (Wazuh): agents, syslog, alerting | planned |
 | 8 | Remote access over Tailscale with per-user ACLs | planned |
