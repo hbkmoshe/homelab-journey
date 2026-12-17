@@ -31,16 +31,16 @@ A read-only audit (network scans, hypervisor API with an auditor-only role, NAS 
 | Phase | Focus | Status |
 |---|---|---|
 | 0 | Discovery and baseline (read-only) | done |
-| 1 | Target architecture: zones, firewall matrix, placement, rollback plans | in review |
-| 2 | Backups (Proxmox Backup Server, 3-2-1) and NAS migration with checksum verification | planned |
-| 3 | Zone-based firewall, default-deny between VLANs, Wi-Fi hardening | planned |
+| 1 | Target architecture: zones, firewall matrix, placement, rollback plans | done |
+| 2 | Backups (Proxmox Backup Server, 3-2-1) and NAS migration with checksum verification | in progress (nightly backups + tested restore live) |
+| 3 | Zone-based firewall, default-deny between VLANs, Wi-Fi hardening | in progress ([write-up](docs/phase-03-network.md)) |
 | 4 | Central SSO (Authentik): OIDC, LDAP, forward-auth, MFA | planned |
 | 5 | Redundant internal DNS with failover | planned |
-| 6 | Hardening: named admins, key-only SSH, Ansible, CIS/STIG-style scans | planned |
+| 6 | Hardening: named admins, key-only SSH, Ansible, CIS/STIG-style scans | in progress (baseline scan done) |
 | 7 | SIEM (Wazuh): agents, syslog, alerting | planned |
 | 8 | Remote access over Tailscale with per-user ACLs | planned |
 | 9 | Self-hosted services for family and friends | planned |
-| 10 | CCNA and cyber-range labs on isolated VLANs | planned |
+| 10 | CCNA and cyber-range labs on isolated VLANs | first labs live ([write-up](docs/phase-10-labs.md)) |
 | 11 | Dashboard and request/ticketing system | planned |
 
 ## How the work is run
