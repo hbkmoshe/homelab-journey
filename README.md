@@ -2,7 +2,11 @@
 
 A personal homelab project: rebuilding a working-but-ad-hoc home lab into a segmented, hardened, monitored and backed-up environment, run as a phased project with approval gates, a risk register and measured before/after results.
 
-> All identifiers in this repo (IP addresses, hostnames, domains, usernames, MAC addresses) are sanitized or replaced with examples. Configuration shown here is illustrative; the real configs live in a private repository.
+![NetOps: the homelab operations dashboard (live topology, security posture, device inventory, change log)](docs/images/netops-dashboard.png)
+
+*NetOps, the operations dashboard built in this project: a nightly agent scans every VLAN and redraws the map; posture is scored from the findings register. Sensitive details are blurred.*
+
+> All identifiers in this repo (IP addresses, hostnames, domains, usernames, MAC addresses) are sanitized or replaced with examples. Dashboard screenshots blur IPs, MACs, domains and personal devices; generic server role names are left readable. Configuration shown here is illustrative; the real configs live in a private repository.
 
 ## The starting point (Phase 0 - discovery)
 
